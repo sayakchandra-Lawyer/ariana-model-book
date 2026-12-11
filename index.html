@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariana, The Model Book</title>
+<meta name="claude:search" content="A model book for casting agents and brands, styled as a contemporary European fashion editorial. Visitors move through portraits, looks, an immersive slideshow, movement, an editorial story, everyday pictures and a short casting film, open any photograph full screen, browse the complete book and read the casting profile. Also called a lookbook, casting portfolio or comp card.">
+<meta name="description" content="Ariana. Fashion, commercial and lifestyle model book.">
+<meta property="og:title" content="Ariana, The Model Book">
+<meta property="og:description" content="Fashion, commercial and lifestyle model book.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2322211f'/%3E%3Ctext x='31' y='45' font-family='Didot,Bodoni 72,Bodoni MT,Times New Roman,serif' font-size='38' fill='%23f7f5f0' text-anchor='middle'%3EA.%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..500&family=Jost:wght@300..500&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion, hushed luxury: a children's fashion house campaign book, made to be cast from
+   IDEA   a European fashion-house lookbook: parchment pages, Bodoni wordmark, numbered chapters, one story in charcoal
+   PICTURE the photographs at deliberate scale; the opening is one black-and-white portrait, never cropped
+   COLOUR fixed: parchment ground, charcoal bands, stone rules, a muted bronze accent for labels
+   TYPE   Bodoni Moda wordmark and headings + Jost labels and text
+   LAYOUT laptop: wordmark column left, portrait right; phone: wordmark, portrait, line and link */
+:root{color-scheme:light;--parch:#f7f5f0;--stone:#c3b7a7;--ink:#22211f;--bronze:#9c8568;--bronzet:#7a6750;--mute:#6b645b;--gut:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+html:has(dialog[open]){overflow:hidden}
+body{margin:0;background:var(--parch);color:var(--ink);font:300 16px/1.65 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.band{padding:clamp(56px,8vw,120px) max(var(--gut),env(safe-area-inset-right,0px)) clamp(56px,8vw,120px) max(var(--gut),env(safe-area-inset-left,0px))}
+.wrap{max-width:1320px;margin-inline:auto}
+.night{background:var(--ink);color:var(--parch);--mute:#b5ab9d;--bronzet:#c3b7a7}
+h1,h2{font-family:"Bodoni Moda",Didot,"Times New Roman",serif;font-weight:400;letter-spacing:-.015em;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(44px,5.6vw,76px)}
+p{margin:0 0 1em;max-width:34em}
+.lab{font:500 12px/1.4 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--bronzet);margin:0}
+.link{display:inline-block;font:500 12px/1 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:14px 0;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:background-size .45s cubic-bezier(.2,.7,.2,1)}
+.link:hover,.link:focus-visible{background-size:30% 1px}
+button.link{border:0;background-color:transparent;cursor:pointer;text-align:left}
+header.top{position:sticky;top:0;z-index:5;background:var(--parch);border-bottom:1px solid color-mix(in srgb,var(--stone) 55%,transparent);padding-inline:max(var(--gut),env(safe-area-inset-left,0px)) max(var(--gut),env(safe-area-inset-right,0px))}
+header.top .wrap{display:flex;align-items:center;gap:20px;padding:12px 0}
+.mark{font-family:"Bodoni Moda",serif;font-size:22px;text-decoration:none;letter-spacing:.04em}
+.mark .s{display:none}
+nav{margin-left:auto;display:flex;gap:clamp(14px,2.6vw,36px);align-items:center}
+nav a,nav button{border:0;cursor:pointer;font:500 12px/1 Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:14px 0;color:var(--ink);background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s ease}
+nav a:hover,nav a:focus-visible,nav button:hover,nav button:focus-visible{background-size:100% 1px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,72px);align-items:center}
+.hero{padding-top:clamp(24px,3vw,44px);padding-bottom:clamp(56px,6vw,96px)}
+.name{font-size:clamp(76px,10.5vw,160px);line-height:.9;margin:22px 0 26px -.03em;font-weight:400;font-variation-settings:"opsz" 96}
+.tag{font:400 13px/1.5 Jost,sans-serif;letter-spacing:.32em;text-transform:uppercase;margin:0 0 32px}
+/* hero keeps its 4:5 frame whole: width follows the available height instead of cropping */
+.hero .ph{justify-self:end;width:min(100%,max(300px,calc((100svh - 140px) * .8)),800px)}
+.hero .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ch{border-top:1px solid var(--stone);padding-top:20px;margin-bottom:clamp(28px,3.5vw,56px)}
+.night .ch{border-color:#45413b}
+.ch h2{margin-top:14px}
+.ph{all:unset;display:block;box-sizing:border-box;width:100%;cursor:zoom-in;position:relative;overflow:hidden;background:color-mix(in srgb,var(--stone) 35%,transparent)}
+.ph:focus-visible{outline:2px solid var(--bronze);outline-offset:4px}
+.ph img{width:100%;opacity:0;transition:opacity .6s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.ph img.ok{opacity:1}
+.ph:hover img{transform:scale(1.015)}
+.cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:12px}
+.cap .d{font-size:14px;color:var(--mute)}
+/* one full-width row: each photograph grows by its aspect ratio, so all share one height and none is cropped */
+.strip{display:flex;gap:clamp(14px,2.2vw,32px);align-items:start}
+.strip{margin-inline:auto}
+.strip>*{flex:1 1 0}
+.looks figure{margin:0}
+.swipe{display:none}
+.after{display:flex;justify-content:flex-end;margin-top:24px}
+.bleed{margin-inline:calc(50% - 50vw)}
+#editorial .strip{margin-top:clamp(24px,3vw,48px)}
+.bleed img{max-height:calc(100svh - 120px);object-fit:cover}
+.every{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(14px,2.2vw,32px);align-items:end}
+.every .side{display:grid;gap:clamp(14px,2.2vw,32px)}
+.bookcta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;border-top:1px solid var(--stone);padding-top:20px}
+#complete{padding-block:0 clamp(56px,8vw,120px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:1px solid currentColor;background:none;cursor:pointer;font:500 12px/1 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;transition:background .35s ease,color .35s ease}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:var(--parch)}
+.night .btn:hover,.night .btn:focus-visible{background:var(--parch);color:var(--ink)}
+.film .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,4vw,72px);align-items:center}
+.vid{position:relative;justify-self:center;width:min(100%,calc((100svh - 160px) * 9 / 16))}
+.vid video{width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}
+.play{position:absolute;inset:0;display:grid;place-items:end start;padding:20px;background:linear-gradient(transparent 55%,rgba(20,19,17,.55));border:0;cursor:pointer;color:var(--parch)}
+.play[hidden]{display:none}
+.play span{display:flex;align-items:center;gap:14px;font:500 12px/1 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--parch);padding:16px 22px;transition:background .35s ease,color .35s ease}
+.play span::before{content:"";border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.play:hover span,.play:focus-visible span{background:var(--parch);color:var(--ink)}
+.play:focus-visible{outline:2px solid var(--parch);outline-offset:-6px}
+.profile .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,72px)}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);margin:0 0 32px;font-size:16px}
+dt,dd{padding:16px 0;border-bottom:1px solid var(--stone);margin:0}
+dt{font:500 12px/1.9 Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--bronzet);padding-right:40px}
+.private{color:var(--mute);margin-bottom:24px}
+.enquire .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,72px);align-items:start}
+.enquire h2{font-size:clamp(48px,7vw,104px)}
+.enquire p{color:var(--mute)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 24px}
+.addr{font-size:14px;line-height:2}
+.enq-form{display:grid;gap:18px;margin:8px 0 28px}
+.enq-form label{display:grid;gap:6px}
+.enq-form input,.enq-form select,.enq-form textarea{font:300 16px/1.5 Jost,sans-serif;color:var(--parch);background:transparent;border:0;border-bottom:1px solid #45413b;padding:8px 0;border-radius:0;width:100%}
+.enq-form select option{color:var(--ink)}
+.enq-form textarea{resize:vertical}
+.enq-form :focus-visible{outline:none;border-bottom-color:var(--parch)}
+.enq-form .btn{justify-self:start}
+.enq-form .btn:disabled{opacity:.5;cursor:wait}
+.hp{position:absolute;left:-9999px}
+.fstat{margin:0;min-height:1.6em;color:var(--parch)}
+.addr a{color:var(--parch);text-decoration:none;border-bottom:1px solid #45413b}
+footer{border-top:1px solid #45413b;padding-inline:max(var(--gut),env(safe-area-inset-left,0px)) max(var(--gut),env(safe-area-inset-right,0px))}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding:40px 0 max(48px,env(safe-area-inset-bottom,0px));font-size:14px;color:#b5ab9d}
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(20,19,17,.6)}
+#book{background:var(--parch);color:var(--ink)}
+#book[open]{display:grid;grid-template-rows:auto 1fr}
+.bhead{display:flex;align-items:center;gap:16px;padding:14px var(--gut);border-bottom:1px solid var(--stone)}
+.bhead .lab{margin-right:auto}
+.bgrid .ph img{aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.bgrid{overflow:auto;overscroll-behavior:contain;padding:clamp(20px,3vw,48px) var(--gut);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,40vw),1fr));gap:clamp(20px,2.6vw,36px) clamp(14px,2vw,28px);align-content:start}
+#lb{background:#141311;color:var(--parch)}
+#lb[open]{display:grid;grid-template-rows:1fr auto}
+.stage{display:grid;place-items:center;padding:clamp(12px,3vw,40px);overflow:hidden}
+.stage img{max-height:calc(100svh - 120px);width:auto;max-width:100%;object-fit:contain;opacity:0;transition:opacity .4s ease}
+.stage img.ok{opacity:1}
+.stage .msg{color:#c3b7a7}
+.bar{display:flex;align-items:center;gap:8px;padding:10px var(--gut) max(14px,env(safe-area-inset-bottom,0px))}
+.bar .lab{margin-right:auto;color:#c3b7a7}
+.ib{min-width:48px;min-height:48px;padding:0 16px;border:1px solid #45413b;background:none;cursor:pointer;font:500 12px/1 Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;transition:border-color .3s ease}
+.ib:hover,.ib:focus-visible{border-color:currentColor;outline:none}
+#book .ib{border-color:var(--stone)}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.frames{background:var(--ink);color:var(--parch);padding:0 var(--gut);--bronzet:#b8ab98}
+.frames .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(24px,4vw,64px);min-height:calc(100svh - 60px);padding-block:clamp(40px,5vw,72px)}
+.fr-meta{display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.fr-meta h2{margin-top:14px;font-size:clamp(44px,5vw,72px)}
+.fr-title{font-family:"Bodoni Moda",serif;font-size:clamp(24px,2.4vw,34px);line-height:1.2;margin:0 0 10px;height:1.2em;white-space:nowrap}
+.fr-count{margin-bottom:24px}
+.fr-stage{position:relative;min-height:min(80svh,860px);outline-offset:6px}
+.fr-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1.2s cubic-bezier(.45,0,.25,1)}
+.fr-stage img.on{opacity:1}
+.fr-ctl{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-left:-14px}
+.fr-bars{display:flex;gap:6px;flex:1 1 100%;margin:0 0 10px 14px}
+.fr-bars span{flex:1;height:1px;background:rgba(247,245,240,.22);position:relative;overflow:hidden}
+.fr-bars i{position:absolute;inset:0;background:var(--parch);transform-origin:left;transform:scaleX(0)}
+.fr-btn{all:unset;box-sizing:border-box;width:48px;height:48px;display:grid;place-items:center;cursor:pointer;color:var(--parch);opacity:.72;transition:opacity .3s ease}
+.fr-btn:hover,.fr-btn:focus-visible{opacity:1}
+.fr-btn:focus-visible{outline:1px solid var(--parch);outline-offset:-4px}
+.fr-btn svg{width:22px;height:14px;stroke:currentColor;fill:none;stroke-width:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{transition:none!important}.ph img{opacity:1}.ph:hover img{transform:none}}
+@media (max-width:760px){
+.mark .l{display:none}.mark .s{display:inline}
+nav{gap:16px}nav a,nav button{letter-spacing:.12em;font-size:12px}
+.hero .wrap,.every,.bookcta,.film .wrap,.profile .wrap,.enquire .wrap{grid-template-columns:minmax(0,1fr)}
+.hero .intro{display:contents}
+.hero .top-t{order:1}.hero .ph{order:2;width:100%;justify-self:stretch}.hero .bot{order:3}
+.name{margin:16px 0 0}
+.tag{margin-bottom:16px}
+.ch{margin-bottom:24px}
+.looks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1 * var(--gut));padding-inline:var(--gut);scrollbar-width:none}
+.looks::-webkit-scrollbar{display:none}
+.looks figure{flex:0 0 auto;width:calc(var(--r) * 105vw);scroll-snap-align:center}
+.swipe{display:block;margin-top:16px}
+.after{justify-content:flex-start;margin-top:8px}
+.strip:not(.looks){flex-direction:column}.strip:not(.looks)>*{flex:none}
+.vid{width:100%}
+.frames .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:20px;padding-block:56px 40px}
+.fr-meta{display:contents}
+.fr-top{order:1}.fr-stage{order:2;min-height:0;aspect-ratio:4/5;max-height:70svh}.fr-bot{order:3}
+.fr-title{font-size:24px}
+.fr-count{margin-bottom:12px}
+}
+@media (max-width:360px){
+header.top .wrap{gap:10px}
+nav{gap:10px}nav a,nav button{letter-spacing:.06em;font-size:11px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="mark" href="#top" aria-label="Ariana, back to top"><span class="l">Ariana</span><span class="s">A.</span></a>
+<nav aria-label="Main"><button class="openbook" type="button">The Book</button><a href="#film">Film</a><a href="#profile">Profile</a><a class="enq" href="#enquire">Enquire</a></nav>
+</div></header>
+
+<main>
+<section class="band hero" id="top"><div class="wrap">
+<div class="intro">
+<div class="top-t"><p class="lab">The Model Book</p><h1 class="name">Ariana</h1></div>
+<div class="bot"><p class="tag">Fashion · Commercial · Lifestyle</p><a class="link" href="#portraits">Explore the portfolio</a></div>
+</div>
+<button class="ph" type="button" data-id="62"><img class="ok" src="w/m62.webp" srcset="w/m62.webp 800w, w/l62.webp 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1600" height="2000" fetchpriority="high" decoding="async" alt="Black-and-white headshot with a jewelled headband"></button>
+</div></section>
+
+<section class="band" id="portraits" style="padding-top:0"><div class="wrap">
+<div class="ch"><div><p class="lab">01</p><h2>Portraits</h2></div></div>
+<div class="strip">
+<button class="ph" data-id="52" data-s="(max-width:760px) 100vw, 25vw"></button>
+<button class="ph" data-id="53" data-s="(max-width:760px) 100vw, 28vw"></button>
+<button class="ph" data-id="59" data-s="(max-width:760px) 100vw, 26vw"></button>
+<button class="ph" data-id="60" data-s="(max-width:760px) 100vw, 25vw"></button>
+</div>
+</div></section>
+
+<section class="band" id="looks" style="padding-top:0"><div class="wrap">
+<div class="ch"><div><p class="lab">02</p><h2>The Looks</h2></div></div>
+<div class="looks strip">
+<figure><button class="ph" data-id="47" data-s="(max-width:760px) 78vw, 44vw"></button><figcaption class="cap"><span class="lab">Occasion</span><span class="d">Fashion &amp; occasion wear</span></figcaption></figure>
+<figure><button class="ph" data-id="3" data-s="(max-width:760px) 78vw, 28vw"></button><figcaption class="cap"><span class="lab">Everyday</span><span class="d">Catalogue &amp; lifestyle</span></figcaption></figure>
+<figure><button class="ph" data-id="30" data-s="(max-width:760px) 78vw, 28vw"></button><figcaption class="cap"><span class="lab">Active</span><span class="d">Sportswear &amp; play</span></figcaption></figure>
+</div>
+<p class="lab swipe" aria-hidden="true">Swipe · 3 looks</p>
+<div class="after"><button class="link openbook" type="button">More looks in the complete book</button></div>
+</div></section>
+
+<section class="frames" id="frames" aria-roledescription="carousel" aria-label="In Frames, a slideshow of six photographs"><div class="wrap">
+<div class="fr-meta">
+<div class="fr-top"><p class="lab">03</p><h2>In Frames</h2></div>
+<div class="fr-bot">
+<p class="fr-title" id="frt" aria-live="off"></p>
+<p class="lab fr-count" id="frc"></p>
+<div class="fr-ctl"><div class="fr-bars" id="frb" aria-hidden="true"></div>
+<button class="fr-btn" id="frp" type="button" aria-label="Previous photograph"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M21 7H1M7 1 1 7l6 6"/></svg></button>
+<button class="fr-btn" id="frx" type="button" aria-label="Pause slideshow" aria-pressed="false"><svg viewBox="0 0 22 14" id="frxi" aria-hidden="true"><path d="M8 1v12M14 1v12"/></svg></button>
+<button class="fr-btn" id="frn" type="button" aria-label="Next photograph"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7h20M15 1l6 6-6 6"/></svg></button>
+</div>
+</div>
+</div>
+<div class="fr-stage" id="frs" tabindex="0" role="group" aria-roledescription="slide" aria-label="Photograph. Use the left and right arrow keys to move."></div>
+</div></section>
+
+<section class="band" id="motion"><div class="wrap">
+<div class="ch"><div><p class="lab">04</p><h2>In Motion</h2></div></div>
+<div class="strip">
+<button class="ph" data-id="31" data-s="(max-width:760px) 100vw, 21vw"></button>
+<button class="ph" data-id="56" data-s="(max-width:760px) 100vw, 37vw"></button>
+<button class="ph" data-id="29" data-s="(max-width:760px) 100vw, 21vw"></button>
+<button class="ph" data-id="20" data-s="(max-width:760px) 100vw, 21vw"></button>
+</div>
+</div></section>
+
+<section class="band night" id="editorial"><div class="wrap">
+<div class="ch"><div><p class="lab">05</p><h2>Light &amp; Reflection</h2></div></div>
+<div class="bleed"><button class="ph" data-id="12" data-s="100vw"></button></div>
+<div class="strip">
+<button class="ph" data-id="57" data-s="(max-width:760px) 100vw, 20vw"></button>
+<button class="ph" data-id="5" data-s="(max-width:760px) 100vw, 20vw"></button>
+<button class="ph" data-id="25" data-s="(max-width:760px) 100vw, 60vw"></button>
+</div>
+</div></section>
+
+<section class="band" id="everyday"><div class="wrap">
+<div class="ch"><div><p class="lab">06</p><h2>Everyday</h2></div></div>
+<div class="every">
+<button class="ph" data-id="1" data-s="(max-width:760px) 100vw, 40vw"></button>
+<div class="side"><button class="ph" data-id="33" data-s="(max-width:760px) 100vw, 56vw"></button><button class="ph" data-id="2" data-s="(max-width:760px) 100vw, 56vw"></button></div>
+</div>
+</div></section>
+
+<section class="band" id="complete"><div class="wrap bookcta">
+<p class="lab">27 photographs</p><button class="link openbook" type="button">View the complete book</button>
+</div></section>
+
+<section class="band night film" id="film"><div class="wrap">
+<div><p class="lab">07</p><h2 style="margin-top:14px">The Film</h2><p class="lab" style="margin-top:22px">Casting film · 18 seconds</p></div>
+<div class="vid"><video id="v" src="w/film.mp4" poster="w/poster.jpg" preload="none" playsinline width="1080" height="1920" aria-label="Short casting film of Ariana turning from front to profile"></video><button class="play" id="play" type="button" aria-label="Play the film"><span>Play film</span></button></div>
+</div></section>
+
+<section class="band profile" id="profile"><div class="wrap">
+<div><p class="lab">08</p><h2 style="margin-top:14px">Profile</h2></div>
+<div>
+<dl>
+<dt>Hair</dt><dd>Black, shoulder length</dd>
+<dt>Eyes</dt><dd>Dark brown</dd>
+<dt>Casting</dt><dd>Fashion · Commercial · Lifestyle</dd>
+</dl>
+<p class="private">Age, measurements, sizes and availability are shared privately by her guardian.</p>
+<a class="btn" id="card" href="#enquire">Request casting card</a>
+</div>
+</div></section>
+
+<section class="band night enquire" id="enquire"><div class="wrap">
+<div><p class="lab">09</p><h2 style="margin-top:18px">Casting enquiries</h2></div>
+<div><p>All enquiries are managed by a parent or guardian.</p><p>Ask about availability, sizes, usage and buyouts, or request a casting card.</p>
+<form class="enq-form" id="enq">
+<label><span class="lab">Enquiry</span><select name="type" id="etype"><option>Casting enquiry</option><option>Casting card request</option><option>Booking</option></select></label>
+<label><span class="lab">Name</span><input name="name" required autocomplete="name"></label>
+<label><span class="lab">Email</span><input name="email" type="email" required autocomplete="email"></label>
+<label><span class="lab">Agency or brand</span><input name="agency" autocomplete="organization"></label>
+<label><span class="lab">Project, usage, dates and city</span><textarea name="message" rows="4" required></textarea></label>
+<input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Send enquiry</button>
+<p class="fstat" id="fstat" role="status" aria-live="polite"></p>
+</form>
+<div class="contact"><a class="btn" id="wa" href="#enquire" target="_blank" rel="noopener">WhatsApp</a></div>
+<p class="addr">Or write to <a id="mailt"></a><br><a id="tel"></a></p></div>
+</div></section>
+</main>
+
+<footer class="night"><div class="wrap"><span>Ariana · The Model Book</span><span>Images for casting use only.</span></div></footer>
+
+<dialog id="book" aria-label="The complete model book">
+<div class="bhead"><p class="lab">Complete book · 27</p><button class="ib" id="bclose" type="button">Close</button></div>
+<div class="bgrid" id="bgrid"></div>
+</dialog>
+
+<dialog id="lb" aria-label="Photograph viewer">
+<div class="stage" id="stage"><img id="lbimg" alt=""></div>
+<div class="bar"><span class="lab" id="lbcap"></span><button class="ib" id="prev" type="button" aria-label="Previous photograph">Prev</button><button class="ib" id="next" type="button" aria-label="Next photograph">Next</button><button class="ib" id="close" type="button">Close</button></div>
+</dialog>
+
+<script>
+/* CONTACT: the only place to change the guardian's email and phone.
+   phone: country code and number, digits only (e.g. 919812345678); leave '' to hide WhatsApp */
+const CONTACT={email:'sayakchandra@gmail.com',phone:''};
+{
+const A=[
+[62,1600,2000,'Black-and-white headshot with a jewelled headband','Portraits'],
+[60,1333,2000,'Colour headshot, direct to camera','Portraits'],
+[53,1600,2000,'Smiling, hand in her hair, rose sequinned top','Portraits'],
+[52,1333,2000,'Smiling over her shoulder, black and white','Portraits'],
+[59,1500,2000,'Three-quarter profile against window light, black and white','Portraits'],
+[55,2000,2000,'Smiling with a hand in her hair, black and white','Portraits'],
+[4,1125,2000,'Close profile looking away, a bow in her hair','Portraits'],
+[5,1125,2000,'Profile looking down, black and white','Portraits'],
+[26,1125,2000,'Full length in a rose tulle dress','Looks'],
+[3,1125,2000,'Full length in a white denim jacket and patched jeans','Looks'],
+[19,1125,2000,'Full length, hands on hips, white top and pink skirt','Looks'],
+[24,1125,2000,'Full length with a foot on a football','Looks'],
+[35,1125,2000,'Full length against a wood wall, black and white','Looks'],
+[28,1125,2000,'Three-quarter length in the garden, smiling','Looks'],
+[31,1125,2000,'Leaping in mid-air on a lawn','Motion'],
+[29,1125,2000,'Reaching up to catch a ball','Motion'],
+[30,1125,2000,'Kicking a ball on the grass','Motion'],
+[56,2000,2000,'Hair in motion as she turns to camera, black and white','Motion'],
+[20,1125,2000,'Lying on a mat with her feet kicked up','Motion'],
+[12,2000,1125,'Adjusting an earring in a mirror','Editorial'],
+[25,2000,1125,'In a rose dress beside her reflection','Editorial'],
+[8,1125,2000,'At a mirror, seen from behind and in the reflection','Editorial'],
+[57,1125,2000,'Leaning on a mirror to make a symmetrical figure with her reflection','Editorial'],
+[47,1600,2000,'Seated on the floor in a rose dress against a walnut wall','Editorial'],
+[1,1429,2000,'Sitting on a wooden floor, looking up and laughing','Everyday'],
+[2,2000,1125,'Smiling between two stacks of books','Everyday'],
+[33,2000,1125,'Leaning on a table of books, chin on her hand','Everyday']];
+const at=Object.fromEntries(A.map((a,i)=>[a[0],i]));
+const nm=id=>String(id).padStart(2,'0');
+const two=n=>String(n).padStart(2,'0');
+const ss=a=>`w/m${nm(a[0])}.webp ${Math.round(a[1]/2)}w, w/l${nm(a[0])}.webp ${a[1]}w`;
+const $=id=>document.getElementById(id);
+
+/* enquiries open a prefilled email or WhatsApp message to the guardian */
+const mail=(sub,body)=>`mailto:${CONTACT.email}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`;
+$('mailt').href='mailto:'+CONTACT.email;$('mailt').textContent=CONTACT.email;
+if(CONTACT.phone){
+  $('wa').href='https://wa.me/'+CONTACT.phone+'?text='+encodeURIComponent('Hello, I would like to enquire about Ariana for a casting.');
+  $('tel').href='tel:+'+CONTACT.phone;$('tel').textContent='+'+CONTACT.phone;
+}else{$('wa').parentElement.remove();$('tel').remove()}
+
+/* enquiry form: sent to CONTACT.email through FormSubmit; where outside requests are blocked, it opens the visitor's mail app instead */
+const ef=$('enq'),fst=$('fstat');
+$('card').addEventListener('click',()=>{$('etype').value='Casting card request'});
+ef.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const d=Object.fromEntries(new FormData(ef));
+  if(d._honey)return;
+  const btn=ef.querySelector('button');btn.disabled=true;fst.textContent='Sending…';
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/'+CONTACT.email,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({_subject:d.type+': Ariana',_replyto:d.email,_template:'table',enquiry:d.type,name:d.name,email:d.email,agency:d.agency,message:d.message})});
+    const j=await r.json();
+    if(!r.ok||String(j.success)!=='true')throw new Error(j.message||r.status);
+    ef.reset();fst.textContent='Thank you. Your enquiry has been sent, and her guardian will reply by email.';
+  }catch(err){
+    fst.textContent='Opening your mail app to send this enquiry.';
+    location.href=mail(d.type+': Ariana',`Enquiry: ${d.type}\nName: ${d.name}\nEmail: ${d.email}\nAgency or brand: ${d.agency}\n\n${d.message}`);
+  }finally{btn.disabled=false}
+});
+const mkImg=(a,sizes)=>{
+  const im=document.createElement('img');
+  im.loading='lazy';im.decoding='async';im.width=a[1];im.height=a[2];im.alt=a[3];im.sizes=sizes;im.srcset=ss(a);im.src=`w/m${nm(a[0])}.webp`;
+  // failed photographs stay as a quiet placeholder rather than a broken image
+  im.addEventListener('load',()=>im.classList.add('ok'));
+  if(im.complete&&im.naturalWidth)im.classList.add('ok');
+  return im;
+};
+
+/* lightbox */
+const lb=$('lb'),li=$('lbimg'),cap=$('lbcap'),stage=$('stage');
+let list=[],cur=0,tok=0,opener=null;
+const pre=a=>{const p=new Image();p.sizes='100vw';p.srcset=ss(a);p.src=`w/l${nm(a[0])}.webp`;return p};
+const show=i=>{
+  cur=(i+list.length)%list.length;
+  const a=A[list[cur]],my=++tok;
+  li.classList.remove('ok');
+  cap.textContent=two(cur+1)+' / '+two(list.length)+' · '+a[4];
+  const n=pre(a);
+  const put=()=>{if(my!==tok)return;li.src=n.currentSrc||n.src;li.alt=a[3];li.classList.add('ok')};
+  n.onload=()=>{n.decode?n.decode().then(put,put):put()};
+  n.onerror=()=>{if(my!==tok)return;li.removeAttribute('src');li.alt='This photograph could not load.';li.classList.add('ok')};
+  [cur+1,cur-1].forEach(j=>pre(A[list[(j+list.length)%list.length]]));
+};
+const openModal=d=>{try{d.showModal()}catch(e){d.setAttribute('open','')}};
+const openLb=(l,i,from)=>{list=l;opener=from;show(i);if(!lb.open)openModal(lb);$('close').focus();sync()};
+lb.addEventListener('close',()=>{tok++;if(opener)opener.focus();sync()});
+$('prev').onclick=()=>show(cur-1);
+$('next').onclick=()=>show(cur+1);
+$('close').onclick=()=>lb.close();
+stage.addEventListener('click',e=>{if(e.target===stage)lb.close()});
+document.addEventListener('keydown',e=>{if(!lb.open)return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+let x0=null;
+lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(cur+(d<0?1:-1));x0=null});
+
+/* main page photographs */
+const phs=[...document.querySelectorAll('main .ph')];
+phs.forEach(b=>{
+  const a=A[at[+b.dataset.id]];
+  const it=b.closest('.strip>*');if(it){it.style.flexGrow=a[1]/a[2];it.style.setProperty('--r',a[1]/a[2])}
+  b.type='button';b.setAttribute('aria-label','Open photograph: '+a[3]);
+  if(!b.querySelector('img'))b.append(mkImg(a,b.dataset.s||'50vw'));
+  b.addEventListener('click',()=>openLb(all,at[+b.dataset.id],b));
+});
+
+// each row is capped so its shared height fits one screen under the header and captions
+document.querySelectorAll('.strip').forEach(s=>{
+  const r=[...s.querySelectorAll('.ph')].reduce((t,b)=>{const a=A[at[+b.dataset.id]];return t+a[1]/a[2]},0);
+  s.style.maxWidth=`calc((100svh - 170px) * ${r.toFixed(3)} + ${s.children.length-1} * clamp(14px,2.2vw,32px))`;
+});
+
+/* complete book, built on first open */
+const book=$('book'),grid=$('bgrid'),all=A.map((_,i)=>i);
+let built=false,bookOpener=null;
+const build=()=>{
+  if(built)return;built=true;
+  A.forEach((a,i)=>{
+    const it=document.createElement('div');
+    const b=document.createElement('button');b.className='ph';b.type='button';b.setAttribute('aria-label','Open photograph '+(i+1)+': '+a[3]);
+    b.append(mkImg(a,'(max-width:760px) 50vw, 25vw'));
+    b.addEventListener('click',()=>openLb(all,i,b));
+    const c=document.createElement('div');c.className='cap';
+    const s1=document.createElement('span');s1.className='lab';s1.textContent=two(i+1)+' / '+two(A.length);
+    const s2=document.createElement('span');s2.className='lab';s2.textContent=a[4];
+    c.append(s1,s2);it.append(b,c);grid.append(it);
+  });
+};
+document.querySelectorAll('.openbook').forEach(b=>b.addEventListener('click',()=>{build();bookOpener=b;openModal(book);$('bclose').focus();sync()}));
+$('bclose').onclick=()=>book.close();
+book.addEventListener('close',()=>{if(bookOpener)bookOpener.focus();sync()});
+
+/* film */
+const v=$('v'),pl=$('play'),plt=pl.querySelector('span');
+pl.addEventListener('click',()=>{
+  plt.textContent='Loading';v.controls=true;
+  v.play().then(()=>{pl.hidden=true;v.focus()}).catch(()=>{plt.textContent='Film unavailable, try again'});
+});
+v.addEventListener('play',()=>{pl.hidden=true;sync()});
+v.addEventListener('pause',sync);
+
+/* In Frames */
+const F=[[55,'Smile'],[4,'Profile'],[35,'Denim'],[25,'Reflection'],[56,'Turn'],[28,'Garden']];
+const HOLD=6000,sec=$('frames'),stg=$('frs'),ft=$('frt'),fc=$('frc'),fb=$('frb'),fx=$('frx'),fxi=$('frxi');
+const mq=matchMedia('(prefers-reduced-motion: reduce)');
+const slides=F.map(([id,t])=>{
+  const a=A[at[id]],im=document.createElement('img');
+  im.alt=a[3];im.decoding='async';im.width=a[1];im.height=a[2];im.sizes='(max-width:760px) 100vw, 70vw';im.setAttribute('aria-hidden','true');
+  stg.append(im);
+  const s=document.createElement('span'),i=document.createElement('i');s.append(i);fb.append(s);
+  return {im,t,a,bar:i};
+});
+let fi=0,nx=0,el=0,last=0,raf=0,want=!mq.matches,vis=false,loaded=false,ftok=0,pend=false,foc=false,hov=false,started=false;
+const one=s=>{if(!s.im.getAttribute('src')){s.im.srcset=ss(s.a);s.im.src=`w/l${nm(s.a[0])}.webp`}};
+const load=()=>{if(loaded)return;loaded=true;slides.forEach(one)};
+// resolves true only when the photograph actually loaded
+const ready=im=>im.complete?Promise.resolve(im.naturalWidth>0):new Promise(r=>{
+  const done=ok=>{clearTimeout(t);r(ok)};
+  const t=setTimeout(()=>done(im.complete&&im.naturalWidth>0),10000);
+  im.addEventListener('load',()=>done(true),{once:true});im.addEventListener('error',()=>done(false),{once:true});
+});
+const paint=()=>{slides.forEach((s,j)=>{s.bar.style.transform=`scaleX(${j<fi?1:j===fi?Math.min(el/HOLD,1):0})`})};
+const go=async(i,d=1,tries=0)=>{
+  const n=(i+slides.length)%slides.length,my=++ftok,s=slides[n];
+  nx=n;one(s);
+  let ok=await ready(s.im);
+  if(ok&&s.im.decode){try{await s.im.decode()}catch(e){}}
+  if(my!==ftok)return;
+  if(!ok){if(tries<slides.length-1)return go(n+d,d,tries+1);nx=fi;el=0;return}
+  fi=n;el=0;started=true;
+  slides.forEach((x,j)=>{const on=j===n;x.im.classList.toggle('on',on);on?x.im.removeAttribute('aria-hidden'):x.im.setAttribute('aria-hidden','true')});
+  stg.setAttribute('aria-label',`Photograph ${n+1} of ${slides.length}: ${s.a[3]}. Use the left and right arrow keys to move.`);
+  ft.textContent=s.t;fc.textContent=two(n+1)+' / '+two(slides.length);
+  paint();sync();
+};
+const running=()=>want&&vis&&started&&!document.hidden&&!book.open&&!lb.open&&v.paused&&!foc&&!hov;
+const tick=t=>{
+  raf=0;if(!running())return;
+  el+=Math.min(t-last,1000);last=t;paint();
+  if(el>=HOLD&&!pend){pend=true;go(nx+1).finally(()=>{pend=false})}
+  raf=requestAnimationFrame(tick);
+};
+function sync(){
+  if(running()&&!raf){last=performance.now();raf=requestAnimationFrame(tick)}
+  if(!running()&&raf){cancelAnimationFrame(raf);raf=0}
+  // announce changes only when the visitor moves the slideshow, not during autoplay
+  ft.setAttribute('aria-live',want&&!foc?'off':'polite');
+}
+const setWant=w=>{want=w;fx.setAttribute('aria-pressed',String(!w));fx.setAttribute('aria-label',w?'Pause slideshow':'Play slideshow');fxi.innerHTML=w?'<path d="M8 1v12M14 1v12"/>':'<path d="M7 1l9 6-9 6z"/>';sync()};
+setWant(want);
+mq.addEventListener&&mq.addEventListener('change',e=>{if(e.matches)setWant(false)});
+$('frp').onclick=()=>go(nx-1,-1);
+$('frn').onclick=()=>go(nx+1,1);
+fx.onclick=()=>setWant(!want);
+sec.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(nx+1,1)}if(e.key==='ArrowLeft'){e.preventDefault();go(nx-1,-1)}});
+// pause while a keyboard user is inside the slideshow or the pointer rests on its controls
+sec.addEventListener('focusin',()=>{foc=!!sec.querySelector(':focus-visible');sync()});
+sec.addEventListener('focusout',e=>{if(!sec.contains(e.relatedTarget)){foc=false;sync()}});
+const ctl=sec.querySelector('.fr-ctl');
+ctl.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hov=true;sync()}});
+ctl.addEventListener('pointerleave',()=>{hov=false;sync()});
+let sx=null;
+stg.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stg.addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)go(nx+(d<0?1:-1),d<0?1:-1);sx=null});
+document.addEventListener('visibilitychange',sync);
+if('IntersectionObserver' in window){
+  const near=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){go(0).then(load);near.disconnect()}},{rootMargin:'900px 0px'});near.observe(sec);
+  const seen=new IntersectionObserver(es=>{const e=es[es.length-1];vis=e.isIntersecting&&(e.intersectionRatio>=.5||e.intersectionRect.height>=innerHeight*.5);sync()},{threshold:[0,.25,.5,.75,1]});seen.observe(stg);
+}else{vis=true;go(0).then(load)}
+}
+</script>
+</body>
+</html>
