@@ -71,7 +71,7 @@ nav a:hover,nav a:focus-visible,nav button:hover,nav button:focus-visible{backgr
 .after{display:flex;justify-content:flex-end;margin-top:24px}
 .bleed{margin-inline:calc(50% - 50vw)}
 #editorial .strip{margin-top:clamp(24px,3vw,48px)}
-.bleed img{max-height:calc(100svh - 120px);object-fit:cover}
+.bleed img{max-height:calc(100svh - 120px);object-fit:cover;object-position:50% 30%}
 .every{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(14px,2.2vw,32px);align-items:end}
 .every .side{display:grid;gap:clamp(14px,2.2vw,32px)}
 .bookcta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;border-top:1px solid var(--stone);padding-top:20px}
@@ -117,7 +117,9 @@ dialog::backdrop{background:rgba(20,19,17,.6)}
 #book[open]{display:grid;grid-template-rows:auto 1fr}
 .bhead{display:flex;align-items:center;gap:16px;padding:14px var(--gut);border-bottom:1px solid var(--stone)}
 .bhead .lab{margin-right:auto}
-.bgrid .ph img{aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+/* uniform cells, whole photograph: landscape and tall frames sit on the caption line uncropped */
+.bgrid .ph{background:none}
+.bgrid .ph img{aspect-ratio:4/5;object-fit:contain;object-position:50% 100%}
 .bgrid{overflow:auto;overscroll-behavior:contain;padding:clamp(20px,3vw,48px) var(--gut);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,40vw),1fr));gap:clamp(20px,2.6vw,36px) clamp(14px,2vw,28px);align-content:start}
 #lb{background:#141311;color:var(--parch)}
 #lb[open]{display:grid;grid-template-rows:1fr auto}
